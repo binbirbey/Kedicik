@@ -1,0 +1,23 @@
+[functions.property-market-analysis]
+verify_jwt = false
+entrypoint = "./functions/property-market-analysis/index.ts"
+
+[functions.import-listing]
+verify_jwt = true
+entrypoint = "./functions/import-listing/index.ts"
+
+[functions.parcel-lookup]
+verify_jwt = false
+entrypoint = "./functions/parcel-lookup/index.ts"
+
+[functions.chat-guest-info]
+verify_jwt = false
+entrypoint = "./functions/chat-guest-info/index.ts"
+
+[functions.phone-verify]
+verify_jwt = true
+entrypoint = "./functions/phone-verify/index.ts"
+
+[functions.visitor-ping]
+verify_jwt = true
+entrypoint = "./functions/visitor-ping/index.ts"

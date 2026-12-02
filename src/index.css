@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap');
+@import url('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --ink: 247 247 250; --cream: 13 13 19; --sage: 244 63 104; --gold: 255 178 26; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; overflow-x: hidden; }
+body { margin: 0; background: #0d0d13; color: rgb(var(--ink)); font-family: 'Inter', sans-serif; overflow-x: hidden; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+button, input, select, textarea { font: inherit; }
+::selection { background: #f43f68; color: #ffffff; }
+.display { font-family: 'Playfair Display', serif; }
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+.animate-rise { animation: rise .6s ease both; }
+.boot-matrix-column { position: absolute; top: -28rem; left: calc(var(--column-index, 0) * 4.1667%); white-space: pre; color: #4ade80; font-family: monospace; font-size: 14px; line-height: 1.55; text-shadow: 0 0 8px rgba(74, 222, 128, .65); animation: matrix-fall 2.4s linear infinite; }
+.boot-matrix-column:nth-child(3n) { color: #22c55e; opacity: .65; }
+.boot-matrix-column:nth-child(4n) { color: #bbf7d0; opacity: .85; }
+.boot-progress { transition: width .08s linear; }
+@keyframes matrix-fall { from { transform: translateY(-18rem); } to { transform: translateY(125vh); } }
+
+.leaflet-container { width: 100%; height: 100%; }

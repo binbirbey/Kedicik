@@ -1,0 +1,27 @@
+# bağımlılıklar ve derleme çıktıları
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# gizli ve yerel ayarlar (anahtarlar depoya girmemeli)
+.env
+.env.*
+!.env.example
+
+# sistem / editör dosyaları
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.log
+npm-debug.log*
+
+# Supabase yerel dosyaları
+supabase/.branches/
+supabase/.temp/
+
+# Bolt / dağıtım durumu
+.bolt/
+supabase/functions-deploy-state.json
